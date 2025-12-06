@@ -1,0 +1,391 @@
+ body {
+   margin: 3;
+   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+     'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+     sans-serif;
+   -webkit-font-smoothing: antialiased;
+   -moz-osx-font-smoothing: grayscale;
+   text-align: center;
+   align-items: center;
+ }
+
+ code {
+   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+     monospace;
+ }
+
+ #ggg {
+   margin: 3%;
+   justify-content: center;
+   align-items: center;
+   text-align: center;
+   margin-left: 3;
+
+ }
+
+ .w-6rem {
+   padding: 5px;
+ }
+
+ .lll {
+   width: 65%;
+ }
+
+ #ppp {
+   align-items: center;
+   justify-content: center;
+   text-align: center;
+   padding: 7px;
+ }
+
+ .asd {
+   display: flex;
+   flex-wrap: nowrap;
+   justify-content: center;
+   text-align: center;
+   padding: 12;
+ }
+
+ .jkl {
+   align-items: center;
+   justify-content: center;
+   text-align: center;
+
+ }
+
+ .store-list{
+  display: flex; 
+  flex-wrap: wrap;
+  justify-content: space-around; 
+}
+
+.store-card {
+  flex: 0 1 calc(40% - 2px); 
+  margin: 9px; 
+  box-sizing: border-box; 
+}
+
+ .container {
+   max-width: 1200px;
+   margin: -57 auto;
+   padding: 20px;
+ }
+
+ header {
+   text-align: center;
+   margin-bottom:0px;
+ }
+
+ header h1 {
+   font-size: 3rem;
+   font-weight: 700;
+   letter-spacing: 2px;
+   color: #00838f;
+   text-transform: uppercase;
+ }
+
+ .split-screen {
+   display: flex;
+   height: 80vh;
+   gap: 20px;
+ }
+
+ .left-side,
+ .right-side {
+   flex: 1;
+   overflow-y: auto;
+ }
+
+ .left-side {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+ }
+
+ .register-container {
+   width: 90%;
+   max-width: 400px;
+ }
+
+ .right-side .products {
+   display: grid;
+   grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+   gap: 20px;
+   padding: 10px;
+ }
+
+ .card {
+   background: white;
+   border-radius: 12px;
+   padding: 15px;
+   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+   text-align: center;
+   transition: transform 0.2s ease;
+ }
+
+ .card:hover {
+   transform: translateY(-5px);
+   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+ }
+
+ .card img {
+   max-width: 100%;
+   border-radius: 8px;
+   margin-bottom: 15px;
+ }
+
+ .card h2 {
+   font-size: 1.2rem;
+   margin-bottom: 8px;
+   color: #00796b;
+ }
+
+ .price {
+   font-weight: 700;
+   font-size: 1.1rem;
+   margin-bottom: 15px;
+   color: #004d40;
+ }
+
+ button {
+   background: #00838f;
+   border: none;
+   color: white;
+   padding: 10px 15px;
+   border-radius: 8px;
+   cursor: pointer;
+   font-weight: 600;
+   transition: background-color 0.3s ease;
+ }
+
+ button:hover {
+   background: #60dec9;
+ }
+
+ .split-screen {
+   display: flex;
+   height: 100vh;
+   gap: 20px;
+ }
+
+ .left-side {
+   flex: 1;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   height: 100%;
+   padding: 20px;
+   background: #e0f7fa;
+   box-shadow: 3px 0 10px rgba(0, 0, 0, 0.1);
+ }
+
+ .register-container {
+   max-width: 400px;
+   width: 100%;
+   margin: auto 0;
+ }
+
+ .register-form .card {
+   display: flex;
+   flex-direction: column;
+   gap: 15px;
+ }
+
+ .register-form .card>* {
+   width: 100%;
+ }
+
+ .navbar {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   background: #b2ebf2;
+   padding: 15px 30px;
+   box-shadow: 0 2px 8px rgba(0, 131, 143, 0.3);
+   font-weight: 600;
+ }
+
+ .logo {
+   font-size: 1.8rem;
+   color: #004d40;
+   letter-spacing: 3px;
+   text-transform: uppercase;
+ }
+
+ .nav-links {
+   list-style: none;
+   display: flex;
+   gap: 25px;
+   margin: 0;
+   padding: 0;
+ }
+
+ .nav-links li a {
+   text-decoration: none;
+   color: #00796b;
+   font-size: 1.1rem;
+   transition: color 0.3s ease;
+ }
+
+ .nav-links li a:hover {
+   color: #004d40;
+   border-bottom: 2px solid #004d40;
+   padding-bottom: 2px;
+ }
+
+
+ .navbar {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   background: #b2ebf2;
+   padding: 15px 30px;
+   box-shadow: 0 2px 8px rgba(0, 131, 143, 0.3);
+   direction: rtl;
+ }
+
+ .logo {
+   font-size: 1.8rem;
+   color: #004d40;
+   letter-spacing: 3px;
+   font-weight: bold;
+ }
+
+ .nav-links {
+   list-style: none;
+   display: flex;
+   align-items: center;
+   gap: 25px;
+   margin: 0;
+   padding: 0;
+ }
+
+ .nav-links li a {
+   text-decoration: none;
+   color: #00796b;
+   font-size: 1.1rem;
+   transition: color 0.3s ease;
+ }
+
+ .nav-links li a:hover {
+   color: #004d40;
+   border-bottom: 2px solid #004d40;
+   padding-bottom: 2px;
+ }
+
+ .nav-button {
+   background: #00838f;
+   border: none;
+   color: white;
+   padding: 8px 12px;
+   border-radius: 8px;
+   font-weight: 600;
+   cursor: pointer;
+   transition: background-color 0.3s ease;
+ }
+
+ .nav-button:hover {
+   background-color: #004d40;
+ }
+
+
+ .login-wrapper {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   height: 100vh;
+   background-color: #e0f7fa;
+ }
+
+ .login-card {
+   background: white;
+   padding: 40px;
+   border-radius: 16px;
+   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+   width: 100%;
+   max-width: 400px;
+   text-align: right;
+   direction: rtl;
+ }
+
+ .login-title {
+   color: #00695c;
+   font-size: 1.8rem;
+   margin-bottom: 20px;
+   text-align: center;
+ }
+
+ .login-form {
+   display: flex;
+   flex-direction: column;
+   gap: 20px;
+ }
+
+ .login-btn {
+   background-color: #00838f;
+   border: none;
+ }
+
+ .login-btn:hover {
+   background-color: #004d40;
+ }
+
+ .login-card {
+   background: white;
+   padding: 40px;
+   border-radius: 16px;
+   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+   width: 100%;
+   max-width: 400px;
+   text-align: center;
+   /* מרכז טקסט + שדות */
+   direction: rtl;
+ }
+
+ .login-form {
+   display: flex;
+   flex-direction: column;
+   gap: 20px;
+   align-items: center;
+   /* מרכז את השדות */
+ }
+
+ .login-form .p-inputtext,
+ .login-form .p-password {
+   width: 100%;
+   max-width: 280px;
+ }
+
+ .category-page {
+  padding: 2rem;
+  text-align: center;
+}
+
+.category-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.category-card {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+  overflow: hidden;
+}
+
+.category-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.category-card h2 {
+  margin: 0.5rem 0;
+}
+
+.category-card:hover {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
